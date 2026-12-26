@@ -72,3 +72,7 @@ luau tests/test_wrapper.luau
 ## Source
 
 Based on the Roblox creator docs (github.com/Roblox/creator-docs), read in December 2026. Roblox can change its API, so check the live docs if something looks off. This is not an official Roblox product.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
